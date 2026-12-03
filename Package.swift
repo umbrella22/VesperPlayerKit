@@ -32,33 +32,33 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "VesperPlayerKit",
-            url: "https://github.com/umbrella22/Vesper/releases/download/v0.12.1/VesperPlayerKit.xcframework.zip",
-            checksum: "b14acdb0c10261d865b3fc80e4c6e08a30f73c7dea1de0dafe503c815405ab82"
+            url: "https://github.com/umbrella22/Vesper/releases/download/v0.13.0/VesperPlayerKit.xcframework.zip",
+            checksum: "fa3d62b7c4ede4c87104d81d6f63890976cdba7e4dd89ea030bd4b1f4ba8f6a9"
         ),
         .binaryTarget(
             name: "VesperFFmpegAVCodec",
-            url: "https://github.com/umbrella22/Vesper/releases/download/v0.12.1/VesperFFmpegAVCodec.xcframework.zip",
-            checksum: "88cd3eb5d293d601696d05755b6ffc76cd6fcc47610cec82d882851964e55d76"
+            url: "https://github.com/umbrella22/Vesper/releases/download/v0.13.0/VesperFFmpegAVCodec.xcframework.zip",
+            checksum: "228d57ecfab84e3111b47ae146d6e4d41006cc98fa2f0739793a30ba326e0cdf"
         ),
         .binaryTarget(
             name: "VesperFFmpegAVFormat",
-            url: "https://github.com/umbrella22/Vesper/releases/download/v0.12.1/VesperFFmpegAVFormat.xcframework.zip",
-            checksum: "e3acd400077243607ec9fd64308e9e1d4896eb3954a10d8e92554efe964195fb"
+            url: "https://github.com/umbrella22/Vesper/releases/download/v0.13.0/VesperFFmpegAVFormat.xcframework.zip",
+            checksum: "f1c67629fbe93d496f1a3dbd9d2cd99d8f962e4903d5125653aaeaeb897a0928"
         ),
         .binaryTarget(
             name: "VesperFFmpegAVUtil",
-            url: "https://github.com/umbrella22/Vesper/releases/download/v0.12.1/VesperFFmpegAVUtil.xcframework.zip",
-            checksum: "19b6ae60d481ef1356fcd3fd5cd5ba544573b3006d393c904c231fefaa739f8e"
+            url: "https://github.com/umbrella22/Vesper/releases/download/v0.13.0/VesperFFmpegAVUtil.xcframework.zip",
+            checksum: "6203030c4c7703da60704902bb511d2d74e811c567a0387256b28d0b5d07e188"
         ),
         .binaryTarget(
             name: "VesperPlayerRemuxFfmpegPlugin",
-            url: "https://github.com/umbrella22/Vesper/releases/download/v0.12.1/VesperPlayerRemuxFfmpegPlugin.xcframework.zip",
-            checksum: "c125b4275058d03152dacdbdd6db196f40254e21004bcc9672cbc376b5b381b0"
+            url: "https://github.com/umbrella22/Vesper/releases/download/v0.13.0/VesperPlayerRemuxFfmpegPlugin.xcframework.zip",
+            checksum: "f14652f67526fad8dde8e4cdd78ba6baf471a53197ab192219344bf4a2e05a0b"
         ),
         .binaryTarget(
             name: "VesperPlayerSourceNormalizerFfmpegPlugin",
-            url: "https://github.com/umbrella22/Vesper/releases/download/v0.12.1/VesperPlayerSourceNormalizerFfmpegPlugin.xcframework.zip",
-            checksum: "fd0c53d8091716d68943a555ce3ffc10b9db6dcec6b4d4e4ef765f8d8d7a5710"
+            url: "https://github.com/umbrella22/Vesper/releases/download/v0.13.0/VesperPlayerSourceNormalizerFfmpegPlugin.xcframework.zip",
+            checksum: "ba7bf34bb97c2ef09b33e027012c0853ada051e2da302f9a443a749885a1eb7d"
         ),
         .target(
             name: "VesperPlayerKitUI",
